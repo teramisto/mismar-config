@@ -1,0 +1,59 @@
+{
+  "rev": 1,
+  "mainHost": "https://vidnest.pro",
+  "legacyHosts": [],
+  "backups": [
+    {
+      "number": 1,
+      "name": "vidsrc.sh",
+      "enabled": true,
+      "movie": "https://vidsrc.sh/embed/movie/{id}?autoplay=1",
+      "tv": "https://vidsrc.sh/embed/tv/{id}/{season}/{episode}?autoplay=1&autonext=1"
+    },
+    {
+      "number": 2,
+      "name": "vidy.st",
+      "enabled": true,
+      "movie": "https://vidy.st/movie/{tmdb}?color=60C1E5&autoplay=true",
+      "tv": "https://vidy.st/tv/{tmdb}/{season}/{episode}?color=60C1E5&autoplay=true&nextEpisode=true&autoplayNextEpisode=true"
+    },
+    {
+      "number": 3,
+      "name": "vidup.to",
+      "enabled": true,
+      "movie": "https://vidup.to/movie/{id}?autoPlay=true&theme=60C1E5",
+      "tv": "https://vidup.to/tv/{id}/{season}/{episode}?autoPlay=true&theme=60C1E5"
+    },
+    {
+      "number": 4,
+      "name": "vidcore.net",
+      "enabled": true,
+      "movie": "https://vidcore.net/movie/{id}?autoPlay=true&theme=60C1E5",
+      "tv": "https://vidcore.net/tv/{id}/{season}/{episode}?autoPlay=true&theme=60C1E5&nextButton=true&autoNext=true"
+    },
+    {
+      "number": 5,
+      "name": "vaplayer.ru",
+      "enabled": true,
+      "movie": "https://vaplayer.ru/embed/movie/{tmdb}",
+      "tv": "https://vaplayer.ru/embed/tv/{tmdb}/{season}/{episode}"
+    },
+    {
+      "number": 6,
+      "name": "chromiumsrc.pages.dev",
+      "enabled": true,
+      "movie": "https://chromiumsrc.pages.dev/embed?movie={tmdb}&autoplay=true&color=60C1E5",
+      "tv": "https://chromiumsrc.pages.dev/embed?tv={tmdb}&s={season}&e={episode}&autoplay=true&color=60C1E5"
+    }
+  ],
+  "adHosts": [],
+  "block": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "buttonText": "",
+    "buttonUrl": "",
+    "dismissible": true,
+    "versionBelow": 0
+  }
+}
