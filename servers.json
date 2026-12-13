@@ -1,12 +1,12 @@
 {
-  "rev": 2,
+  "rev": 3,
   "mainHost": "https://vidnest.pro",
   "legacyHosts": [],
   "backups": [
     {
       "number": 1,
       "name": "vidsrc.sh",
-      "enabled": false,
+      "enabled": true,
       "movie": "https://vidsrc.sh/embed/movie/{id}?autoplay=1",
       "tv": "https://vidsrc.sh/embed/tv/{id}/{season}/{episode}?autoplay=1&autonext=1"
     },
