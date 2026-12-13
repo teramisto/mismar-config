@@ -1,5 +1,5 @@
 {
-  "rev": 3,
+  "rev":4,
   "mainHost": "https://vidnest.pro",
   "legacyHosts": [],
   "backups": [
@@ -40,10 +40,10 @@
     },
     {
       "number": 6,
-      "name": "chromiumsrc.pages.dev",
+      "name": "vidlink.pro",
       "enabled": true,
-      "movie": "https://chromiumsrc.pages.dev/embed?movie={tmdb}&autoplay=true&color=60C1E5",
-      "tv": "https://chromiumsrc.pages.dev/embed?tv={tmdb}&s={season}&e={episode}&autoplay=true&color=60C1E5"
+      "movie": "https://vidlink.pro/embed?movie={tmdb}&autoplay=true&color=60C1E5",
+      "tv": "https://vidlink.pro/embed?tv={tmdb}&s={season}&e={episode}&autoplay=true&color=60C1E5"
     }
   ],
   "adHosts": [],
